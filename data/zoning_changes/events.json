@@ -118,5 +118,29 @@
     ],
     "baseline_snapshot": "2026-11-03",
     "first_detected": "2026-11-04"
+  },
+  {
+    "event_id": "zoning-81282",
+    "kind": "new zoning polygon",
+    "zoning_from": "RMH",
+    "zoning_to": "RL",
+    "zoning_to_description": "Residential Low-Rise",
+    "bylaw_number": null,
+    "community_association": "DEWDNEY EAST",
+    "ward": "6",
+    "lon": -104.56185,
+    "lat": 50.450467,
+    "nearest_address": "#47 Row E 1400 E 12Th Avenue",
+    "approx_area_m2": 52217,
+    "linked_applications": [
+      {
+        "file_number": "PL202500403",
+        "address": "1400 E 12th Avenue",
+        "application_type": "Zoning Bylaw Amendment",
+        "description": "Rezoning from the RMH \u2013 Residential Manufactured Home Zone to RL \u2013 Residential Low-Rise Zone"
+      }
+    ],
+    "baseline_snapshot": "2026-12-04",
+    "first_detected": "2026-12-12"
   }
 ]

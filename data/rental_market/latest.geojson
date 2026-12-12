@@ -360,6 +360,16 @@
         "Average Rent": 1415.0,
         "Units": 16027.0
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "Year": 2026,
+        "Vacancy Rate": 3.5,
+        "Average Rent": 1425.0,
+        "Units": 16891.0
+      }
     }
   ]
 }
